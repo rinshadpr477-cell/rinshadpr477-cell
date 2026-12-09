@@ -1,7 +1,7 @@
-# 👋 Hey, I'm RINSHAD PR
+#  Hey, I'm RINSHAD PR
 
 <h3 align="center">
-  🚀 Software Engineer | Distributed Systems | Real-Time Engineering | AI Systems
+   Software Engineer | Distributed Systems | Real-Time Engineering | AI Systems
 </h3>
 
 <div align="center">
@@ -25,18 +25,18 @@ I'm a **Software Engineer** passionate about building scalable, reliable, and in
 
 Currently working on production platforms for banking and logistics clients, with experience in backend engineering, real-time communication, distributed architectures, and applied AI.
 
-- 🔭 Working with **Java 21, Spring Boot 3, TypeScript & Node.js**
-- ⚡ Exploring **Event-Driven Architecture & Distributed Systems**
-- 🤖 Building **RAG Pipelines & Multi-Agent AI Systems**
-- 🔄 Interested in **Apache Kafka, Redis & Transactional Systems**
-- ☁️ Experienced with **Docker, AWS & CI/CD**
-- 🎯 Focused on writing maintainable, production-ready software.
+-  Working with **Java 21, Spring Boot 3, TypeScript & Node.js**
+-  Exploring **Event-Driven Architecture & Distributed Systems**
+-  Building **RAG Pipelines & Multi-Agent AI Systems**
+-  Interested in **Apache Kafka, Redis & Transactional Systems**
+-  Experienced with **Docker, AWS & CI/CD**
+-  Focused on writing maintainable, production-ready software.
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+##  Tech Stack & Technologies
 
-### 💻 Languages
+###  Languages
 
 <div align="center">
 
@@ -48,7 +48,7 @@ Currently working on production platforms for banking and logistics clients, wit
 
 </div>
 
-### ⚙️ Backend & Distributed Systems
+###  Backend & Distributed Systems
 
 <div align="center">
 
@@ -100,7 +100,7 @@ Currently working on production platforms for banking and logistics clients, wit
 
 ---
 
-## 🚀 Featured Engineering Projects
+##  Featured Engineering Projects
 
 ### 🏦 01. Enterprise Bank Communication & Collections Platform
 
@@ -151,7 +151,7 @@ Currently working on production platforms for banking and logistics clients, wit
 
 ---
 
-### 🚀 04. AI Startup Guide
+###  04. AI Startup Guide
 
 **AI-driven startup discovery and market viability evaluation platform**
 
