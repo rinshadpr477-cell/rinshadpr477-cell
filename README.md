@@ -1,262 +1,267 @@
-\<!-- ═══════════════════ HEADER ═══════════════════ -->
+# 👋 Hey, I'm RINSHAD PR
 
-\<div align="center">
+<h3 align="center">
+  🚀 Software Engineer | Distributed Systems | Real-Time Engineering | AI Systems
+</h3>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:172554,70:164E63,100:7C3AED&height=220&section=header&text=RINSHAD%20PR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DISTRIBUTED%20SYSTEMS%20%7C%20APPLIED%20AI&descSize=15&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,35:172554,70:164E63,100:7C3AED\&height=220\&section=header\&text=RINSHAD%20PR\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20DISTRIBUTED%20SYSTEMS%20%7C%20APPLIED%20AI\&descSize=15\&descAlignY=60\&animation=fadeIn)" alt="Rinshad PR header"/>
+<div align="center">
 
-\<a href="[https://readme-typing-svg.herokuapp.com](https://readme-typing-svg.herokuapp.com)">
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Engineering+Systems+That+Scale.;Building+Real-Time+%26+Event-Driven+Backends.;Exploring+Multi-Agent+AI+%26+RAG.;Java+%7C+Kafka+%7C+TypeScript+%7C+PostgreSQL.;Turning+Complexity+Into+Reliable+Software](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=750\&lines=Engineering+Systems+That+Scale.;Building+Real-Time+%26+Event-Driven+Backends.;Exploring+Multi-Agent+AI+%26+RAG.;Java+%7C+Kafka+%7C+TypeScript+%7C+PostgreSQL.;Turning+Complexity+Into+Reliable+Software)." alt="Typing animation"/>
-\</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Building+Reliable+Backend+Systems+%F0%9F%9A%80;Engineering+Real-Time+Applications+%E2%9A%A1;Exploring+AI+%26+Multi-Agent+Systems+%F0%9F%A4%96;Java+%7C+Spring+Boot+%7C+Kafka+%7C+TypeScript;Turning+Complex+Problems+Into+Clean+Solutions+%F0%9F%92%A1" alt="Typing SVG" />
 
-\<br/>
+<br/>
 
-\<a href="[https://portfolio-rinshad.vercel.app/](https://portfolio-rinshad.vercel.app/)">\<img src="[https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=black)"/>\</a>
-\<a href="[https://linkedin.com/in/rinshadpr477-cell](https://linkedin.com/in/rinshadpr477-cell)">\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-\<a href="[https://github.com/rinshadpr477-cell](https://github.com/rinshadpr477-cell)">\<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/>\</a>
-\<a href="mailto\:rinshadpr477\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-FF6B35?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-FF6B35?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F00?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rinshad.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rinshadpr477-cell)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rinshadpr477-cell)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinshadpr477@gmail.com)
 
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=rinshadpr477-cell&style=flat-square&color=00D9FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=rinshadpr477-cell\&style=flat-square\&color=00D9FF\&label=PROFILE+VIEWS)" alt="Profile views"/>
-
-\</div>
+</div>
 
 ---
 
-## `01 / SYSTEM.IDENTITY`
+## 🧑‍💻 About Me
 
-```java
-public class RinshadPR {
+I'm a **Software Engineer** passionate about building scalable, reliable, and intelligent software systems.
 
-    String role = "Software Engineer";
-    String focus = "Distributed & Real-Time Systems";
+Currently working on production platforms for banking and logistics clients, with experience in backend engineering, real-time communication, distributed architectures, and applied AI.
 
-    String[] engineering = {
-        "Backend Architecture",
-        "Event-Driven Systems",
-        "Distributed Transactions",
-        "Applied AI & Multi-Agent Systems"
-    };
-
-    String philosophy =
-        "Build reliable systems. Solve real problems.";
-
-}
-```
-
-Software Engineer with professional experience delivering production systems for banking and logistics clients.
-
-I work across backend architecture, distributed processing, real-time communication and applied AI, with a strong focus on reliability, performance and maintainability.
-
-- ⚡ Engineering event-driven and distributed applications.
-- 🧠 Exploring RAG, multi-agent orchestration and LLM systems.
-- 🔄 Building reliable asynchronous workflows with Kafka and Redis.
-- ☁️ Deploying containerized applications on AWS.
-- 🎯 Interested in systems that solve meaningful real-world problems.
+- 🔭 Working with **Java 21, Spring Boot 3, TypeScript & Node.js**
+- ⚡ Exploring **Event-Driven Architecture & Distributed Systems**
+- 🤖 Building **RAG Pipelines & Multi-Agent AI Systems**
+- 🔄 Interested in **Apache Kafka, Redis & Transactional Systems**
+- ☁️ Experienced with **Docker, AWS & CI/CD**
+- 🎯 Focused on writing maintainable, production-ready software.
 
 ---
 
-## `02 / TECHNOLOGY.ARSENAL`
+## 🛠️ Tech Stack & Technologies
 
-\<div align="center">
+### 💻 Languages
 
-### LANGUAGES
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=java,ts,js,python&theme=dark](https://skillicons.dev/icons?i=java,ts,js,python\&theme=dark)" alt="Programming languages"/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### BACKEND & ARCHITECTURE
+</div>
 
-\<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,kafka,redis&theme=dark](https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,kafka,redis\&theme=dark)" alt="Backend technologies"/>
+### ⚙️ Backend & Distributed Systems
 
-### DATABASES & STORAGE
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma\&theme=dark)" alt="Database technologies"/>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-### AI & INTELLIGENT SYSTEMS
+</div>
 
-\<img src="[https://skillicons.dev/icons?i=python,huggingface&theme=dark](https://skillicons.dev/icons?i=python,huggingface\&theme=dark)" alt="AI technologies"/>
+### 🗄️ Databases & Persistence
 
-### INFRASTRUCTURE & TOOLING
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=docker,aws,nginx,git,github,githubactions,vscode&theme=dark](https://skillicons.dev/icons?i=docker,aws,nginx,git,github,githubactions,vscode\&theme=dark)" alt="DevOps technologies"/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
 
-\</div>
+</div>
 
-**Core engineering concepts**
+### 🤖 AI & Machine Learning
 
-`Microservices` `Transactional Outbox` `Idempotency` `Dead Letter Queues` `RBAC` `JWT` `OAuth 2.0` `WebSockets` `RAG` `Vector Search` `CI/CD` `System Design`
+<div align="center">
+
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Python](https://img.shields.io/badge/AI_Engineering-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+### ☁️ DevOps & Tools
+
+<div align="center">
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+</div>
 
 ---
 
-## `03 / SELECTED.PROJECTS`
+## 🚀 Featured Engineering Projects
 
-### 🏦 01 — ENTERPRISE BANK COMMUNICATION PLATFORM
+### 🏦 01. Enterprise Bank Communication & Collections Platform
 
-\<sub>FINANCIAL SYSTEMS · EVENT-DRIVEN ARCHITECTURE · DISTRIBUTED RELIABILITY\</sub>
+**Distributed banking communication and automated recovery platform**
 
-**A distributed communication and automated collections platform engineered for banking workflows.**
+`Java 21` `Spring Boot 3` `Apache Kafka` `PostgreSQL` `Docker`
 
-`Java 21` `Spring Boot 3` `Kafka` `PostgreSQL 16` `Flyway` `Docker`
+- ⚡ Implemented Transactional Outbox with `FOR UPDATE SKIP LOCKED` and consumer-side idempotency.
+- 🔄 Designed resilient notification workflows with exponential-backoff retries and Dead Letter Queues.
+- 🔐 Implemented JWT-based RBAC, PII masking and immutable audit logging.
+- 📊 Validated exactly-once processing behavior across 1,000+ simulated events.
+- 🧪 Achieved 70%+ test coverage using JUnit 5 and Mockito.
 
-- ⚡ Implemented Transactional Outbox with PostgreSQL `FOR UPDATE SKIP LOCKED`.
-- 🔒 Built consumer-side idempotency using processed event tracking.
-- 🔄 Developed automated recovery workflows with exponential backoff and DLQs.
-- 🛡️ Implemented PII masking, JWT RBAC and immutable audit records.
-- 🧪 Validated processing behavior across 1,000+ simulated events.
-- 📊 Achieved 70%+ test coverage using JUnit 5 and Mockito.
-
-[**↗ EXPLORE SOURCE CODE**](https://github.com/rinshadpr477-cell/Enterprise-Bank-Communication-Platform)
+🔗 **[View Repository](https://github.com/rinshadpr477-cell/Enterprise-Bank-Communication-Platform)**
 
 ---
 
-### 🤖 02 — GROUNDCREW
+### 🤖 02. Groundcrew — Autonomous RAG & Multi-Agent GitHub Issue Triage
 
-\<sub>ARTIFICIAL INTELLIGENCE · RAG · MULTI-AGENT ORCHESTRATION\</sub>
-
-**Autonomous GitHub issue triage with retrieval-grounded resolution drafting.**
+**AI-powered issue classification and grounded resolution drafting system**
 
 `Next.js` `TypeScript` `FastAPI` `Qdrant` `PostgreSQL` `Ollama`
 
-- 🧠 Indexed 3,181 issues from 5,318 real GitHub issues.
-- 🔍 Implemented semantic retrieval using Qdrant and Sentence Transformers.
-- 🤖 Designed a multi-agent architecture: Router → Retriever → Draft Generator → Critic.
+- 🧠 Indexed 3,181 issues from a dataset of 5,318 real GitHub issues.
+- 🔍 Built semantic retrieval using Qdrant and Sentence Transformers.
+- 🤖 Implemented router, retriever, draft generator and critic agents.
 - 📈 Achieved 96.7% auto-approval (29/30) in evaluation.
-- ⚙️ Integrated CI evaluation gates for router accuracy and retrieval relevance.
+- ⚙️ Integrated CI-gated evaluation with router accuracy and retrieval relevance thresholds.
 - 💰 Supports local Ollama and hosted Hugging Face inference.
 
-[**↗ EXPLORE MY GITHUB PROJECTS**](https://github.com/rinshadpr477-cell)
+🔗 **[View GitHub Profile](https://github.com/rinshadpr477-cell)**
 
 ---
 
-### 📞 03 — BANK AI CALLING PLATFORM
+### 📞 03. Bank AI Calling Platform
 
-\<sub>REAL-TIME AUDIO · VOICE AI · CLOUD ENGINEERING\</sub>
+**Real-time AI-powered outbound voice calling SaaS for banking**
 
-**AI-powered outbound voice calling SaaS built for a banking client.**
+`Next.js` `TypeScript` `PostgreSQL` `Redis` `BullMQ` `Twilio` `Gemini Live API`
 
-`Next.js` `TypeScript` `Twilio` `Gemini Live API` `Redis` `BullMQ` `PostgreSQL`
+- 🎙️ Built bidirectional real-time audio streaming using Twilio Media Streams and Gemini Live API.
+- ⚡ Reduced connection latency from 5 seconds to 2.9 seconds across 300+ calls/day.
+- 🔄 Engineered background processing with Redis and BullMQ.
+- 💳 Integrated Razorpay subscription billing handling 1,000+ transactions/month.
+- ☁️ Deployed using Docker, AWS EC2, NGINX and GitHub Actions CI/CD.
 
-- 🎙️ Built bidirectional real-time audio streaming.
-- ⚡ Reduced connection latency from 5 seconds to 2.9 seconds.
-- 📞 Supported 300+ calls/day with an 82% answer rate.
-- 🔄 Engineered background processing using Redis and BullMQ.
-- 💳 Integrated Razorpay billing handling 1,000+ transactions/month.
-- ☁️ Deployed with Docker, AWS EC2, NGINX and GitHub Actions.
-
-[**↗ VIEW REPOSITORY**](https://github.com/rinshadpr477-cell/bank-ai-calling-platform)
+🔗 **[View Repository](https://github.com/rinshadpr477-cell/bank-ai-calling-platform)**
 
 ---
 
-### 🚀 04 — AI STARTUP GUIDE
+### 🚀 04. AI Startup Guide
 
-\<sub>GENERATIVE AI · FULL-STACK ENGINEERING\</sub>
-
-**AI-driven startup discovery and market viability evaluation.**
+**AI-driven startup discovery and market viability evaluation platform**
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Gemini API`
 
 - 🧠 Developed interactive AI-powered startup discovery workflows.
-- 🔎 Integrated Gemini for structured discovery and querying.
-- 🗄️ Built persistent database schemas and server actions using Prisma.
+- 🔎 Integrated Gemini AI for structured querying and discovery.
+- 🗄️ Implemented persistent database schemas using Prisma ORM.
 
-[**↗ VIEW REPOSITORY**](https://github.com/rinshadpr477-cell/AI-STARTUP-GUIDE)
+🔗 **[View Repository](https://github.com/rinshadpr477-cell/AI-STARTUP-GUIDE)**
 
 ---
 
-### 🧺 05 — LAUNDRYNEAR
+### 🧺 05. LaundryNear
 
-\<sub>FULL-STACK DEVELOPMENT · MARKETPLACE · PAYMENT SYSTEMS\</sub>
+**Full-stack on-demand laundry service marketplace**
 
-**On-demand laundry marketplace connecting customers, vendors and logistics drivers.**
-
-`React` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Razorpay`
+`React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Razorpay`
 
 - 📦 Designed 6+ normalized Mongoose collections.
 - ⚡ Optimized database queries using strategic indexing.
 - 🔐 Implemented role-based JWT authentication.
 - 💳 Integrated Razorpay payment verification and automated webhooks.
 
-[**↗ EXPLORE MORE PROJECTS**](https://github.com/rinshadpr477-cell)
+🔗 **[Explore More Projects](https://github.com/rinshadpr477-cell)**
 
 ---
 
-## `04 / PROFESSIONAL.EXPERIENCE`
+## 💼 Professional Experience
 
-### AIKING Software Solutions
+### Associate Software Engineer — AIKING Software Solutions
 
-**Associate Software Engineer** · Pune
+📍 Pune, India | 📅 June 2026 – Present
 
-`June 2026 – Present`
+- 🚀 Engineered two production platforms for banking and logistics clients as part of a collaborative engineering team.
+- 📞 Contributed to an AI voice calling platform handling 300+ calls/day with approximately 3-second connection latency.
+- 📩 Developed backend functionality for a CSV-driven bulk SMS platform handling 15,000+ messages per campaign.
+- ⚡ Implemented Redis/BullMQ queues, idempotent retries, RBAC and Razorpay billing integrations.
+- ☁️ Containerized services using Docker and deployed with AWS EC2, NGINX and GitHub Actions.
 
-- Engineered production banking and logistics platforms with a collaborative engineering team.
-- Contributed to real-time AI voice systems serving 300+ calls/day.
-- Developed backend functionality for bulk SMS campaigns handling 15,000+ messages per campaign.
-- Implemented Redis/BullMQ queues, idempotent retries, RBAC and Razorpay billing.
-- Containerized services and supported AWS EC2 deployments with NGINX and CI/CD.
+### Full Stack Developer (MERN) — Luminar Technolab
 
-### Luminar Technolab
+📍 Kerala, India | 📅 September 2025 – June 2026
 
-**Full Stack Developer — MERN** · Kerala
-
-`September 2025 – June 2026`
-
-- Built and shipped 10+ full-stack web applications.
-- Developed REST APIs and schemas for a marketplace supporting 500+ registered users.
-- Implemented JWT, OAuth and role-based access control.
-- Deployed applications with Docker, NGINX, SSL/TLS and CI/CD.
+- 💻 Built and shipped 10+ full-stack applications using the MERN stack.
+- 🔗 Designed REST APIs and database schemas for a service marketplace supporting 500+ registered users.
+- 🔐 Implemented JWT and OAuth authentication with role-based access control.
+- 🌐 Deployed applications using Docker, NGINX, SSL/TLS and CI/CD pipelines.
 
 ---
 
-## `05 / GITHUB.ANALYTICS`
-
-\<div align="center">
-
-\<a href="[https://github.com/rinshadpr477-cell](https://github.com/rinshadpr477-cell)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=rinshadpr477-cell&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rinshadpr477-cell\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/> \</a>
-
-\<a href="[https://github.com/rinshadpr477-cell](https://github.com/rinshadpr477-cell)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rinshadpr477-cell&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rinshadpr477-cell\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages"/> \</a>
-
-\<br/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=rinshadpr477-cell&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rinshadpr477-cell\&theme=tokyonight\&hide_border=true)" alt="Contribution streak"/>
-
-\</div>
-
----
-
-## `06 / CONTRIBUTION.ACTIVITY`
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/rinshadpr477-cell/rinshadpr477-cell/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/rinshadpr477-cell/rinshadpr477-cell/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake"/>
-
-\</div>
-
----
-
-## `07 / EDUCATION`
+## 🎓 Education
 
 **B.Tech — Computer Science and Engineering**
 
-Visvesvaraya Technological University · 2021–2025 · Bangalore, India
+Visvesvaraya Technological University | 2021 – 2025 | Bangalore, India
 
-`Data Structures` `Algorithms` `OOP` `DBMS` `Distributed Databases` `Operating Systems`
+📚 Relevant Coursework:
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Database Management Systems
+- Distributed Databases
+- Operating Systems
 
 ---
 
-\<!-- ═══════════════════ FOOTER ═══════════════════ -->
+## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:164E63,100:09090F&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:164E63,100:09090F\&height=130\&section=footer)" alt="Footer"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rinshadpr477-cell&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
 
-### LET'S BUILD SOMETHING THAT MATTERS.
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rinshadpr477-cell&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-**Clean Architecture. Reliable Systems. Intelligent Software.**
+<br/>
 
-\<a href="[https://portfolio-rinshad.vercel.app/](https://portfolio-rinshad.vercel.app/)">PORTFOLIO\</a> ·
-\<a href="[https://linkedin.com/in/rinshadpr477-cell](https://linkedin.com/in/rinshadpr477-cell)">LINKEDIN\</a> ·
-\<a href="mailto\:rinshadpr477\@gmail.com">CONTACT\</a>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=rinshadpr477-cell&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-\<sub>Designed with ☕, curiosity and a passion for engineering.\</sub>
+</div>
 
-\</div>
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rinshadpr477-cell/rinshadpr477-cell/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+💬 Open to connecting with engineers, builders and people working on distributed systems, backend engineering and AI.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rinshadpr477-cell)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-FF6F00?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rinshad.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Journey-181717?style=for-the-badge&logo=github)](https://github.com/rinshadpr477-cell)
+
+[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinshadpr477@gmail.com)
+
+<br/>
+
+### ✨ Build. Engineer. Scale. Innovate. ✨
+
+**Clean Code · Distributed Systems · Real-Time Engineering · Applied AI**
+
+</div>
