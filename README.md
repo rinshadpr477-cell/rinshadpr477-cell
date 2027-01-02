@@ -1,106 +1,211 @@
-# Rinshad P R
+ 
+<div align="center">
 
-**Full-Stack Developer | Implementation Engineer**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,50:111C44,100:5427A8&text=Rinshad%20P%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20IMPLEMENTATION%20ENGINEER&descAlignY=58&descSize=14&animation=fadeIn" width="100%" />
 
-Calicut, Kerala, India
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=7C9CFF&center=true&vCenter=true&width=650&lines=Building+systems+that+scale.;Turning+complex+workflows+into+clean+software.;Full-Stack+%7C+Backend+%7C+Distributed+Systems.;Engineering+reliable+real-world+solutions." alt="Typing animation" />
+</a>
 
-[Portfolio](https://portfolio-rinshad.vercel.app/) · [LinkedIn](https://linkedin.com/in/rinshadpr477-cell) · [Email](mailto:rinshadpr477@gmail.com)
+<br/>
 
----
+<a href="https://portfolio-rinshad.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://linkedin.com/in/rinshadpr477-cell"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:rinshadpr477@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-## About
+<br/><br/>
 
-Full-stack developer with 1+ year of experience building production software: ERP platforms for business clients, and real-time AI voice and bulk messaging systems for banking and logistics clients.
+<img src="https://komarev.com/ghpvc/?username=rinshadpr477-cell&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
 
-I work across React / Next.js frontends and NestJS / Node.js backends with PostgreSQL and MySQL, and I take features from schema design through to Docker and AWS deployment.
-
-**What I focus on**
-
-- **Business workflows:** accounting, payroll, HR, inventory, purchasing, and role-based access in multi-branch ERP systems
-- **Real-time and queue-based systems:** voice streaming, background jobs, idempotent retries
-- **Backend performance:** API response times, query efficiency, and removing N+1 problems
-- **Reliable delivery:** automated tests, CI/CD, and maintainable code
+</div>
 
 ---
 
-## Tech Stack
+## `01` — About Me
 
-| Area | Tools |
-|---|---|
-| **Languages** | TypeScript, JavaScript (ES6+), Python |
-| **Frontend** | React.js, Next.js, Redux, React Hook Form, Zod, Tailwind CSS |
-| **Backend** | Node.js, NestJS, Express.js, REST APIs, WebSocket, JWT, RBAC |
-| **Databases** | PostgreSQL, MySQL, MongoDB, Prisma ORM |
-| **Real-Time and Integrations** | Twilio Media Streams, Gemini Live API, Redis, BullMQ, Razorpay |
-| **DevOps and Testing** | Docker, AWS EC2, NGINX, GitHub Actions, Jest |
+```typescript
+const rinshad = {
+    role: "Full-Stack Developer",
+    location: "Calicut, Kerala, India",
+    experience: "1+ year",
+    focus: [
+        "Enterprise ERP Systems",
+        "Real-Time AI Applications",
+        "Distributed Systems",
+        "Backend Engineering"
+    ],
+    currentlyBuilding: "Scalable production software",
+    mindset: "Understand deeply. Engineer properly. Ship reliably."
+};
+```
 
----
+I'm a Full-Stack Developer and Implementation Engineer who enjoys turning complex business requirements into reliable production systems.
 
-## Experience
+I've worked on enterprise ERP platforms, AI-powered voice calling systems, and high-volume messaging infrastructure for banking and logistics clients.
 
-### Full Stack Developer, Matamix International Pvt Ltd
-*Kozhikode · Oct 2026 to Present*
+I enjoy working across the entire engineering lifecycle — from database architecture and API design to frontend experiences, performance optimization, and cloud deployment.
 
-- Full-stack development across the company's ERP products (DOSO organisation, spa, laundry, and gym ERPs) using React, Next.js, TypeScript, NestJS, Prisma ORM, and MySQL
-- Improve backend performance by reducing redundant queries, removing N+1 problems, and implementing efficient data fetching
-- Build scalable REST APIs, write automated tests, and debug performance bottlenecks
-
-### React Frontend Developer (Full-Stack Contributions), AIKING Software Solutions
-*Sep 2025 to Oct 2026*
-
-- Worked in a team of 5 developers, 1 senior developer, and 2 DevOps engineers on two production platforms for banking and logistics clients
-- Contributed to a CSV-driven bulk SMS backend (personalization, batching, idempotent retries): 15,000+ messages per campaign, 98.5% delivery success, zero duplicates
-- Containerized services with Docker and deployed to AWS EC2 with NGINX and GitHub Actions CI/CD, alongside the DevOps team
+**I care about software that works in the real world, not just in demos.**
 
 ---
 
-## Selected Projects
+## `02` — Engineering Arsenal
 
-### Bank AI Calling Platform
-AI-powered outbound voice calling SaaS for a banking client.
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=ts,js,python,java" />
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" />
+
+### Backend & Architecture
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,fastapi" />
+
+### Databases & Messaging
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka" />
+
+### Infrastructure & Tools
+<img src="https://skillicons.dev/icons?i=docker,aws,nginx,github,git,linux" />
+
+</div>
+
+**Also experienced with:** Prisma ORM, BullMQ, Twilio Media Streams, Gemini Live API, Razorpay, WebSockets, JWT, RBAC, Zod, React Hook Form, GitHub Actions, Jest, JUnit 5 and Mockito.
+
+---
+
+## `03` — Professional Experience
+
+### Full Stack Developer · Matamix International Pvt Ltd
+`October 2026 — Present` · Kozhikode, India
+
+Building and improving production ERP products serving business clients.
+
+- Developing across organisation, spa, laundry and gym ERP platforms.
+- Working with React, Next.js, TypeScript, NestJS, Prisma and MySQL.
+- Optimizing backend performance through query improvements, efficient data fetching and N+1 elimination.
+- Building REST APIs, debugging production issues and improving application reliability.
+
+### React Frontend Developer · AIKING Software Solutions
+`September 2025 — October 2026`
+
+Worked in a team of 5 developers, 1 senior developer and 2 DevOps engineers on production platforms for banking and logistics clients.
+
+- Contributed to a CSV-driven bulk messaging platform supporting 15,000+ messages per campaign.
+- Implemented personalization, batching and idempotent retry workflows.
+- Achieved 98.5% delivery success with zero duplicate messages.
+- Contributed to Docker-based deployments on AWS EC2 using NGINX and GitHub Actions.
+
+---
+
+## `04` — Featured Engineering Projects
+
+### ◈ Bank AI Calling Platform
+**AI-powered outbound voice calling SaaS**
+
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Twilio` `Gemini Live API`
 
-- Live platform handling 300+ calls/day
-- Contributed to the real-time voice pipeline on Twilio Media Streams and the Gemini Live API, helping cut call-connect latency from 5s to 2.9s
-- Built proof-of-concept Redis/BullMQ call orchestration, RBAC authentication, and Razorpay billing integration
+- Live platform handling 300+ calls per day.
+- Contributed to real-time voice streaming using Twilio Media Streams and Gemini Live API.
+- Helped reduce call-connect latency from 5 seconds to 2.9 seconds.
+- Built proof-of-concept Redis/BullMQ call orchestration, RBAC authentication and Razorpay billing integration.
 
-[Repository](https://github.com/rinshadpr477-cell/bank-ai-calling-platform)
+<a href="https://github.com/rinshadpr477-cell/bank-ai-calling-platform">↗ Explore Repository</a>
 
-### Enterprise Bank Communication & Collections Platform
-Personal project: event-driven banking notification and recovery platform.
+---
+
+### ◈ Enterprise Bank Communication & Collections Platform
+**Event-driven banking notification and recovery system**
+
 `Java 21` `Spring Boot 3` `Apache Kafka` `PostgreSQL` `Docker`
 
-- Implemented the transactional outbox pattern with `FOR UPDATE SKIP LOCKED` and consumer-side idempotency
-- Built notification workflows with exponential-backoff retries and dead letter queues
-- Added JWT-based RBAC, PII masking, and immutable audit logging
-- Validated exactly-once processing across 1,000+ simulated events; 70%+ test coverage with JUnit 5 and Mockito
+- Implemented transactional outbox architecture with `FOR UPDATE SKIP LOCKED`.
+- Built reliable notification workflows with exponential-backoff retries and dead-letter queues.
+- Implemented consumer-side idempotency, JWT-based RBAC and PII masking.
+- Added immutable audit logging.
+- Validated exactly-once processing across 1,000+ simulated events.
+- Achieved 70%+ test coverage using JUnit 5 and Mockito.
 
-[Repository](https://github.com/rinshadpr477-cell/Enterprise-Bank-Communication-Platform)
+<a href="https://github.com/rinshadpr477-cell/Enterprise-Bank-Communication-Platform">↗ Explore Repository</a>
 
-### Groundcrew: RAG and Multi-Agent GitHub Issue Triage
-Personal project: grounded issue classification and resolution drafting.
+---
+
+### ◈ Groundcrew
+**RAG + Multi-Agent GitHub Issue Triage**
+
 `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Qdrant` `Ollama`
 
-- Router, retrieval, draft, and critic agents over 5,318 real GitHub issues
-- 96.7% auto-approval in evaluation (29/30); unverifiable drafts escalate to human review
-- CI-gated evaluation harness (72.5% accuracy, 0.82 retrieval relevance) that blocks regressions before merge
-- Pluggable Ollama and Hugging Face backend, running at no inference cost
+- Built router, retrieval, draft and critic agents.
+- Evaluated against 5,318 real GitHub issues.
+- Achieved 96.7% auto-approval in evaluation (29/30).
+- Designed human escalation for unverifiable drafts.
+- Built a CI-gated evaluation harness to prevent regressions.
+- Supports pluggable Ollama and Hugging Face backends.
 
-[Repository](https://github.com/rinshadpr477-cell/groundcrew)
-
-> ERP work at Matamix is proprietary client software, so the code is not public.
-
----
-
-## Education
-
-**B.Tech, Computer Science and Engineering**
-Visvesvaraya Technological University, Bangalore · 2021 to 2025
+<a href="https://github.com/rinshadpr477-cell/groundcrew">↗ Explore Repository</a>
 
 ---
 
-## Contact
+<sub>Enterprise ERP implementations at Matamix are proprietary client software and cannot be publicly shared.</sub>
 
-Open to full-stack and implementation engineering roles in Bengaluru, Kochi, and Calicut.
+---
 
-[LinkedIn](https://linkedin.com/in/rinshadpr477-cell) · [Email](mailto:rinshadpr477@gmail.com) · [Portfolio](https://portfolio-rinshad.vercel.app/)
+## `05` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rinshadpr477-cell&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B9CFF&icon_color=7C3AED&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rinshadpr477-cell&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=8B9CFF&text_color=C9D1D9" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rinshadpr477-cell&theme=tokyonight&hide_border=true&background=050816&ring=7C3AED&fire=8B9CFF&currStreakLabel=8B9CFF" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rinshadpr477-cell&bg_color=050816&color=9CAEFF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `06` — Beyond The Code
+
+```text
+ENGINEERING PHILOSOPHY
+
+01 / Build for scale, not just the happy path.
+02 / Reliability is a feature.
+03 / Understand the system before changing it.
+04 / Automate repetitive work.
+05 / Never stop learning.
+```
+
+**Education**
+
+B.Tech — Computer Science and Engineering  
+Visvesvaraya Technological University, Bangalore · 2021–2025
+
+---
+
+## `07` — Let's Build Something
+
+<div align="center">
+
+### Have an interesting engineering challenge?
+
+I'm open to Full-Stack Developer and Implementation Engineering opportunities in Bengaluru, Kochi and Calicut.
+
+<br/>
+
+<a href="mailto:rinshadpr477@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-Email_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://portfolio-rinshad.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE-My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+
+<br/><br/>
+
+**Building. Learning. Shipping. Repeating.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5427A8,50:111C44,100:050816&height=110&section=footer" width="100%" />
+
+</div>
